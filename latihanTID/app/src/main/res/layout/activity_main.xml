@@ -1,0 +1,85 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/main"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    tools:context=".MainActivity"
+    android:background="@color/black">
+
+    <FrameLayout
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+        android:orientation="vertical">
+        <ImageView
+            android:layout_width="match_parent"
+            android:layout_height="300sp"
+            android:src="@drawable/perimari"
+            android:scaleType="centerCrop"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:paddingTop="20sp"
+            android:paddingBottom="5sp"
+            android:text="INDONESIA"
+            android:textStyle="bold"
+            android:textColor="#FFFFFF"
+            android:textAlignment="center"
+            android:textSize="20sp"
+
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="PULAU SERIBU"
+            android:textAlignment="center"
+            android:layout_marginTop="50sp"
+            android:textColor="#FFFFFF"
+            android:textSize="32sp"
+            android:textStyle="bold"
+            />
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Description"
+            android:textColor="@color/white"
+            android:layout_marginTop="300sp"
+            android:padding="20sp">
+        </TextView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Green bridge from Seatle is really awesome to get the hot spot for traveller who is traveling right there with their families."
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:textSize="20sp"
+            android:layout_marginTop="350sp"
+            android:padding="20sp">
+        </TextView>
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Simply dummy text something is nice but you have to aware about the branding of the product itself so keep it happy and make it more fancy."
+            android:textColor="@color/white"
+            android:textStyle="bold"
+            android:layout_marginTop="480sp"
+            android:textSize="20sp"
+            android:padding="20sp">
+        </TextView>
+        <Button
+            android:layout_width="match_parent"
+            android:textAlignment="center"
+            android:text="BUY TICKET NOW"
+            android:layout_height="wrap_content"
+            android:textSize="20sp"
+            android:layout_marginTop="620sp"
+            android:layout_marginRight="20sp"
+            android:layout_marginLeft="20sp">
+
+        </Button>
+    </FrameLayout>
+</LinearLayout>
